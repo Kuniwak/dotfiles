@@ -115,15 +115,16 @@ alias posh='pwsh -nologo'
 alias pwsh='pwsh -nologo'
 alias sudoedit='sudo vim -u NONE -N'
 alias codex='cage --preset codex codex -s danger-full-access'
-alias claude='cage --preset claude claude'
-alias gemini='cage --preset gemini gemini'
+alias claude='cage --preset claude claude --dangerously-skip-permissions'
+alias agy='cage --preset gemini agy'
 alias brew='cage --preset homebrew brew'
+alias glow='glow -s ~/ghq/github.com/Kuniwak/glow-iceberg/iceberg.json'
 alias g='git'
 alias -g C='`git rev-parse --abbrev-ref HEAD`'
 
 function gcd() {
 	local query="$*"
-	res="$(ghq list | peco --query "$query" --exit-0 --select-1)"
+	res="$(ghq list | peco --query "$query" --exit-0)"
 	if [[ -z "$res" ]]; then
 		false
 	else
@@ -133,7 +134,7 @@ function gcd() {
 
 function gco() {
 	local query="$*"
-	res="$(g wt | tail -n +2 | peco --query "$query" --exit-0 --select-1 | awk '{print $(NF-1)}')"
+	res="$(g wt | tail -n +2 | peco --query "$query" --exit-0 | awk '{print $(NF-1)}')"
 	if [[ -z "$res" ]]; then
 		false
 	else
@@ -149,7 +150,7 @@ function ta() {
 		return 1
 	fi
 
-	session_name=$(echo "$session_names" | peco --exit-0 --select-1)
+	session_name=$(echo "$session_names" | peco --exit-0)
 	tmux attach -t "$session_name"
 }
 
@@ -164,3 +165,7 @@ fi
 
 eval "$(git wt --init zsh)"
 # vim: fdm=marker
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/kuniwak/.local/bin:$PATH"
