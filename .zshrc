@@ -114,9 +114,15 @@ alias less='less -n'
 alias posh='pwsh -nologo'
 alias pwsh='pwsh -nologo'
 alias sudoedit='sudo vim -u NONE -N'
-alias codex='cage --preset codex codex -s danger-full-access'
-alias claude='cage --preset claude claude --dangerously-skip-permissions'
-alias agy='cage --preset gemini agy'
+# Allow writes to the whole local repo (incl. main worktree) when inside a git worktree.
+_cage_repo_allow() {
+	local common
+	common=$(git rev-parse --path-format=absolute --git-common-dir 2>/dev/null) || return 0
+	print -r -- --allow "${common:h}"
+}
+alias codex='cage --preset codex $(_cage_repo_allow) codex -s danger-full-access'
+alias claude='cage --preset claude $(_cage_repo_allow) claude --dangerously-skip-permissions'
+alias agy='cage --preset gemini $(_cage_repo_allow) agy'
 alias brew='cage --preset homebrew brew'
 alias glow='glow -s ~/ghq/github.com/Kuniwak/glow-iceberg/iceberg.json'
 alias g='git'
