@@ -1,5 +1,5 @@
 #jEdit properties
-#Mon Aug 03 13:01:29 JST 2026
+#Mon Sep 21 21:10:20 JST 2026
 Combined\ Options.x=327
 Combined\ Options.y=105
 Global\ Options.last=editing
@@ -88,7 +88,7 @@ navigator.showLineTextSyntax=true
 navigator.showPath=true
 navigator.showStripes=true
 navigator.useNavigatorGoToLine=false
-optional.last.tab=0
+optional.last.tab=1
 options.abbrevs.combobox.index=0
 options.docking.autoLoadModeLayout=false
 options.docking.autoSaveModeLayout=false
