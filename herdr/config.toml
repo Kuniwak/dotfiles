@@ -1,0 +1,67 @@
+onboarding = false
+
+[ui.toast]
+delivery = "system"
+
+[ui]
+status_indicators = "symbols"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+# Iceberg (dark), from ~/.vim/bundle/iceberg.vim/colors/iceberg.vim
+# Comments name the Vim highlight group each color comes from.
+[theme.custom]
+accent = "#84a0c6"         # Statement
+panel_bg = "#161821"       # Normal background
+sidebar_bg = "reset"       # use the terminal background
+active_row_bg = "#1e2132"  # CursorLine
+selection_bg = "#272c42"   # Visual
+surface_dim = "#1e2132"    # CursorLine
+surface0 = "#272c42"       # Visual
+surface1 = "#3e445e"       # MatchParen background
+overlay0 = "#6b7089"       # Comment
+overlay1 = "#818596"       # StatusLine
+subtext0 = "#9a9ca5"       # TabLineSel
+text = "#c6c8d1"           # Normal
+red = "#e27878"            # Error
+green = "#b4be82"          # Special
+yellow = "#e2a478"         # Title (Iceberg's terminal yellow)
+peach = "#e9b189"          # terminal bright yellow
+blue = "#84a0c6"           # Statement
+teal = "#89b8c2"           # String
+mauve = "#a093c7"          # Constant
+
+# Key bindings ported from ~/.tmux.conf
+[keys]
+prefix = "ctrl+t"
+
+detach = "prefix+d"
+rename_tab = "prefix+comma"
+close_tab = "prefix+ampersand"
+last_pane = "prefix+;"
+cycle_pane_next = ["prefix+tab", "prefix+o"]
+open_notification_target = "prefix+shift+o"
+new_tab = "prefix+c"
+
+# herdr's "horizontal" is stacked (tmux split-window -v);
+# "vertical" is side by side (tmux split-window -h).
+split_horizontal = "prefix+s"
+split_vertical = "prefix+v"
+
+focus_pane_up = "prefix+k"
+focus_pane_down = "prefix+j"
+focus_pane_left = "prefix+h"
+focus_pane_right = "prefix+l"
+
+resize_pane_up = "prefix+plus"
+resize_pane_down = "prefix+minus"
+resize_pane_left = "prefix+<"
+resize_pane_right = "prefix+>"
+
+next_agent = "prefix+ctrl+n"
+previous_agent = "prefix+ctrl+p"
+
+# Moved from prefix+s, which is now split_horizontal.
+settings = "prefix+shift+s"

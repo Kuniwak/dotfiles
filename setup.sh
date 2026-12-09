@@ -57,6 +57,7 @@ setup() {
 	symlink_if_not_exists "$dotfiles/.percol.d" "$HOME/.percol.d"
 	symlink_if_not_exists "$dotfiles/.bundle/config" "$HOME/.bundle/config"
 	symlink_if_not_exists "$dotfiles/.config/Microsoft.PowerShell_profile.ps1" "$HOME/.config/powershell/Microsoft.PowerShell_profile.ps1"
+	symlink_if_not_exists "$dotfiles/herdr/config.toml" "$HOME/.config/herdr/config.toml"
 
 	if has zsh; then
 		symlink_with_bkup "$dotfiles/.zshrc" "$HOME/.zshrc"
