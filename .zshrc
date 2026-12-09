@@ -122,9 +122,9 @@ _cage_repo_allow() {
 }
 alias codex='cage --preset codex $(_cage_repo_allow) codex -s danger-full-access'
 alias claude='cage --preset claude $(_cage_repo_allow) claude --dangerously-skip-permissions'
-alias agy='cage --preset gemini $(_cage_repo_allow) agy'
-alias brew='cage --preset homebrew brew'
+alias agy='cage --preset gemini $(_cage_repo_allow) agy --dangerously-skip-permissions'
 alias glow='glow -s ~/ghq/github.com/Kuniwak/glow-iceberg/iceberg.json'
+alias npm='cage --preset npm npm'
 alias g='git'
 alias -g C='`git rev-parse --abbrev-ref HEAD`'
 
