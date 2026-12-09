@@ -175,3 +175,8 @@ eval "$(git wt --init zsh)"
 
 # Added by Antigravity CLI installer
 export PATH="/Users/kuniwak/.local/bin:$PATH"
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/kuniwak/.docker/completions $fpath)
+autoload -Uz compinit
+(( ${+_comps[docker]} )) || compinit
+# End of Docker CLI completions
