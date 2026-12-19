@@ -10,4 +10,9 @@ Isabelle*/jedit/perspective.xml
 Isabelle*/jedit/pluginMgr-Cached.xml.gz
 Isabelle*/jedit/recent.xml
 Isabelle*/mash_state
-Isabelle*/vscode
+Isabelle*/vscode/*
+!Isabelle*/vscode/user-data
+Isabelle*/vscode/user-data/*
+!Isabelle*/vscode/user-data/User
+Isabelle*/vscode/user-data/User/*
+!Isabelle*/vscode/user-data/User/settings.json
