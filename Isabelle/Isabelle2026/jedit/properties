@@ -1,0 +1,15 @@
+#jEdit properties
+#Thu Dec 24 13:02:33 JST 2026
+file=new-file new-file-in-mode open-file %recent-files %recent-directories - reload reload-all isabelle.recode-plain isabelle.recode-symbols %reload-encoding - close-buffer closeall-except-active closeall-bufferset global-close-buffer close-all - save save-as save-a-copy-as save-all - print - exit
+help-menu=about help isabelle-documentation
+keymap.current=imported
+migration.step.checkFileStatus=true
+options-menu=buffer-options global-options plugin-options isabelle.options - %quick-options
+search.beanshell.toggle=false
+search.ignoreCase.toggle=false
+search.regexp.toggle=false
+search.wholeWord.toggle=false
+search.wrap.toggle=false
+view.mbar=file edit search markers folds view utils plugins isabelle-menu options-menu help-menu
+view.x=0
+view.y=35

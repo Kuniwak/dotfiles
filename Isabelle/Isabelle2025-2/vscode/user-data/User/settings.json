@@ -1,6 +1,5 @@
   {
     "editor.fontFamily": "'Isabelle DejaVu Sans Mono'",
-    "editor.fontSize": 11,
     "editor.lineNumbers": "off",
     "editor.renderWhitespace": "none",
     "editor.rulers": [80, 100],
