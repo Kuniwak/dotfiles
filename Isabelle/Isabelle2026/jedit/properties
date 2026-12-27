@@ -1,15 +1,36 @@
 #jEdit properties
-#Thu Dec 24 13:02:33 JST 2026
+#Sun Dec 27 17:46:13 JST 2026
+Combined\ Options.x=50
+Combined\ Options.y=50
+Global\ Options.last=general
+Global\ Options.splitter=189
+Plugin\ Options.last=isabelle-general
+Plugin\ Options.splitter=154
+closeAllConfirm=false
 file=new-file new-file-in-mode open-file %recent-files %recent-directories - reload reload-all isabelle.recode-plain isabelle.recode-symbols %reload-encoding - close-buffer closeall-except-active closeall-bufferset global-close-buffer close-all - save save-as save-a-copy-as save-all - print - exit
 help-menu=about help isabelle-documentation
+hideOpen=true
 keymap.current=imported
+lang.current=en
 migration.step.checkFileStatus=true
+optional.last.tab=1
 options-menu=buffer-options global-options plugin-options isabelle.options - %quick-options
+restore.splits=true
 search.beanshell.toggle=false
 search.ignoreCase.toggle=false
 search.regexp.toggle=false
 search.wholeWord.toggle=false
 search.wrap.toggle=false
+vfs.browser.dialog.height=452
+vfs.browser.dialog.width=462
+vfs.browser.dialog.x=50
+vfs.browser.dialog.y=50
+vfs.browser.last-filter=*[^~\#]
+vfs.browser.modified.width=100
+vfs.browser.size.width=100
+vfs.browser.status.width=100
+vfs.browser.type.width=100
 view.mbar=file edit search markers folds view utils plugins isabelle-menu options-menu help-menu
+view.search.hypersearch.toggle=false
 view.x=0
 view.y=35

@@ -58,5 +58,24 @@
       "warning_dark": "#e2a478",
       "error_dark": "#e27878",
       "spell_checker_dark": "#e27878"
-    }
+    },
+    "isabelle.options.auto_nitpick": "false",
+    "isabelle.options.auto_quickcheck": "false",
+    "isabelle.options.auto_methods": "false",
+    "isabelle.options.auto_sledgehammer": "false",
+    "isabelle.options.auto_solve_direct": "false",
+    "isabelle.options.auto_time_limit": "10",
+    "isabelle.options.show_consts": "false",
+    "isabelle.options.show_main_goal": "false",
+    "files.autoSave": "onWindowChange",
+    "isabelle.options.show_question_marks": "true",
+    "isabelle.options.show_results": "false",
+    "isabelle.options.show_sorts": "false",
+    "isabelle.options.show_types": "false",
+    "isabelle.options.skip_proofs": "false",
+    "isabelle.options.show_brackets": "true",
+    "vim.normalModeKeyBindingsNonRecursive": [{"before": ["j"], "after": ["g", "j"]}, {"before": ["k"], "after": ["g", "k"]}, {"before": ["g", "j"], "after": ["j"]}, {"before": ["g", "k"], "after": ["k"]}, {"before": ["<Down>"], "after": ["g", "j"]}, {"before": ["<Up>"], "after": ["g", "k"]}, {"before": ["Y"], "after": ["y", "$"]}, {"before": ["v", "v"], "after": ["V"]}, {"before": ["n"], "after": ["n", "z", "z"]}, {"before": ["N"], "after": ["N", "z", "z"]}, {"before": ["<Esc>", "<Esc>"], "commands": [":nohlsearch"]}, {"before": ["<C-h>"], "commands": ["workbench.action.focusLeftGroup"]}, {"before": ["<C-j>"], "commands": ["workbench.action.focusBelowGroup"]}, {"before": ["<C-k>"], "commands": ["workbench.action.focusAboveGroup"]}, {"before": ["<C-l>"], "commands": ["workbench.action.focusRightGroup"]}],
+    "vim.visualModeKeyBindingsNonRecursive": [{"before": ["j"], "after": ["g", "j"]}, {"before": ["k"], "after": ["g", "k"]}, {"before": ["g", "j"], "after": ["j"]}, {"before": ["g", "k"], "after": ["k"]}, {"before": ["Y"], "after": ["y", "$"]}, {"before": ["<C-a>"], "commands": ["cursorHomeSelect"]}],
+    "vim.insertModeKeyBindingsNonRecursive": [{"before": ["<C-a>"], "commands": ["cursorHome"]}, {"before": ["<C-b>"], "commands": ["cursorLeft"]}, {"before": ["<C-e>"], "commands": ["cursorEnd"]}, {"before": ["<C-d>"], "commands": ["deleteRight"]}, {"before": ["<C-h>"], "commands": ["deleteLeft"]}, {"before": ["<C-f>"], "commands": ["cursorRight"]}, {"before": ["<C-k>"], "commands": ["deleteAllRight"]}],
+    "vim.handleKeys": {"<C-a>": true, "<C-b>": true, "<C-d>": true, "<C-e>": true, "<C-f>": true, "<C-h>": true, "<C-j>": true, "<C-k>": true, "<C-l>": true}
   }
